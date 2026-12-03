@@ -25,6 +25,8 @@ http://185.32.44.154:80/medeniyyet/index.m3u8
 https://live.itv.az/itv.m3u8
 #EXTINF:-1,Azad Azərbaycan HD
 https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
+#EXTINF:-1,ARB 24 HD
+http://185.32.44.154/arb24/index.m3u8
 #EXTINF:-1,Kanal S HD
 https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8
 #EXTINF:-1,Baku TV
@@ -35,22 +37,49 @@ https://rtmp.baku.tv/hls/bakutv_1080p.m3u8
 http://stream.apa.tv/apastream/index.m3u8
 #EXTINF:-1,Azstar TV HD
 https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8
+#EXTINF:-1,Ses TV HD
+http://145.239.37.125:20458/maksimtv/maksimtv/chunklist_w1215296059.m3u8
+#EXTINF:-1,Son Umid TV HD
+https://cdn-sonumidtv.yayin.com.tr/sonumidtv/sonumidtv/chunklist.m3u8
+#EXTINF:-1,Vilayet TV
+https://nl.livekadeh.com/hls2/vilayet.m3u8
 #EXTINF:-1,EL TV
 http://85.132.53.162:1935/live/eltv/playlist.m3u8
 #EXTINF:-1,Kapaz TV
 http://85.132.78.122:8050/hls/stream/index.m3u8
-#EXTINF:-1,Vilayet TV
-https://nl.livekadeh.com/hls2/vilayet.m3u8
 #EXTINF:-1,Ayaz TV
 https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/720p/720p.m3u8
 #EXTINF:-1,Ayaz TV HD
 https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/1080p/1080p.m3u8
+#EXTINF:-1,KN Music TV
+https://cdn4.yayin.com.tr/kntv/video.m3u8
 #EXTINF:-1,KN Music TV HD
 https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8
+#EXTINF:-1,Vostok TV
+http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
+#EXTINF:-1,Music Azerbaijan HD
+https://cdn-sinematv.yayin.com.tr/sinematv/sinematv/playlist.m3u8
+#EXTINF:-1,Now Music AZ HD
+https://v2.catcast.tv/content/48694/seg-25410024-v1-a1/index.m3u8
+#EXTINF:-1,Ulduz Music AZ HD
+https://v2.catcast.tv/content/50265/seg-25409976-v1-a1/index.m3u8
+#EXTINF:-1,Kanal 65 Music HD
+https://v2.catcast.tv/content/47437/seg-25409996-v1-a1/index.m3u8
+#EXTINF:-1,TV 1 HD
+https://telecast.srthub.net/hls/20850e6a-19a8-df31-6690-7e8af2cdf531/streams/v3/play.m3u8
+#EXTINF:-1,Shirvan TV HD
+https://a8.radyotelekom.com.tr/p/3326/hybrid/play.m3u8
+#EXTINF:-1,FTV HD
+https://stream.ftv.az/live/ftv.m3u8
 #EXTINF:-1,İdman TV HD
 http://185.32.44.154:80/idmanaz/index.m3u8
 #EXTINF:-1,CBC Sport HD
 https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/chunklist.m3u8
+#EXTINF:-1,AnewZ TV
+#EXTVLCOPT:http-referrer=https://cdn.maksnet.tv/em/cubesanewz-secure/
+https://edge-rs-01.maksnet.tv/cubesanewz-secure/smil:cubesanewz-secure.smil/playlist.m3u8
+#EXTINF:-1,Zahra TV HD
+https://ak.imamhussein.live/alzahratvlive/alzahra.smil/playlist.m3u8
 #EXTINF:-1,AzTV HD
 #EXTVLCOPT:http-referrer=https://tvstream.az/
 https://az.tvstream.az/hls/stream9/index.m3u8
@@ -140,6 +169,10 @@ http://cdn.ntv.ru/ntv0/tracks-v3a1/mono.m3u8
 http://cdn.ntv.ru/ntv0_hd/tracks-v1a1/rewind-7150.m3u8
 #EXTINF:-1 audio-track="rus",Россия 1
 https://live.smotrim.ru/vgtrk/0/russia1-hd/1080p.m3u8
+#EXTINF:-1,Russia-K HD
+https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
+#EXTINF:-1,RTR-Planeta HD
+https://stream.smotrim.ru/hls/planeta_rtr_sng/playlist.m3u8?entity=channel&id=512&sign=2abaa592de074d65809a10b6bacc4410
 #EXTINF:-1,Россия 1 HD
 https://stream.smotrim.ru/hls2/russia_hd/playlist_6.m3u8
 #EXTINF:-1 audio-track="rus",Россия 24
@@ -172,6 +205,8 @@ https://tass-hls.servicecdn.ru/httpstreamer/tass-loop-main.stream/playlist.m3u8
 https://stream.smotrim.ru/hls2/moscow_24/playlist_3.m3u8
 #EXTINF:-1 audio-track="rus", Москва. Доверие
 https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8
+#EXTINF:-1,Sankt-Peterburg HD
+https://stream.smotrim.ru/hls2/ext_spbtv/playlist_5.m3u8
 #EXTINF:-1,РГВК Дагестан
 https://dagestan.mediacdn.ru/cdn/dagestan/playlist.m3u8
 #EXTINF:-1,Грозный
@@ -228,19 +263,25 @@ http://cdn.ntv.ru/th_serial/mono.m3u8
 #EXTINF:-1 audio-track="rus",НТВ-Хит
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 http://cdn.ntv.ru/th_hit/tracks-v1a1/playlist.m3u8
-#EXTINF:-1,Честный детектив
+#EXTINF:-1,Смотрим Честный детектив
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
-#EXTINF:-1 ,Смотрим 100% Мужское
+#EXTINF:-1,Смотрим 100% Мужское
 https://stream.smotrim.ru/hls/fasttv02/playlist_3.m3u8
-#EXTINF:-1 ,Смотрим 100% Классика
+#EXTINF:-1,Смотрим 100% Классика
 https://stream.smotrim.ru/hls/fasttv03/playlist_3.m3u8
-#EXTINF:-1 ,Смотрим 100% Любовь
+#EXTINF:-1,Смотрим 100% Любовь
 https://stream.smotrim.ru/hls/fasttv01/playlist_2.m3u8
-#EXTINF:-1 ,Смотрим 100% Праздник
+#EXTINF:-1,Смотрим 100% Горького
+https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8
+#EXTINF:-1,Смотрим 100% К 1
+https://stream.smotrim.ru/hls2/fasttv08/playlist_2.m3u8
+#EXTINF:-1,Смотрим 100% Ток-Шоу
+https://stream.smotrim.ru/hls2/fasttv09/playlist_3.m3u8
+#EXTINF:-1,Смотрим 100% Праздник
 https://stream.smotrim.ru/hls2/fasttv04/playlist_3.m3u8
-#EXTINF:-1 ,Смотрим 100% Факты
+#EXTINF:-1,Смотрим 100% Факты
 https://stream.smotrim.ru/hls2/fasttv06/playlist_3.m3u8
-#EXTINF:-1 ,Смотрим 100% Детское
+#EXTINF:-1,Смотрим 100% Детское
 https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8
 #EXTINF:-1,FON music
 http://tntm.mediacdn.ru/cdn/tntmusic/tracks-v3a1/mono.ts.m3u8
