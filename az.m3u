@@ -17,7 +17,7 @@ https://operativmm.az/tvs/arb24/stream/stream.m3u8
 https://operativmm.az/tvs/realtv/stream2/stream.m3u8
 #EXTINF:-1 tvg-id="IdmanTV.az",İdman TV
 https://operativmm.az/tvs/idman/stream4/stream.m3u8
-#EXTINF:-1 tvg-id="CBCSport.az@HD",CBC Sport
+#EXTINF:-1 tvg-id="CBCSport.az",CBC Sport
 https://operativmm.az/tvs/cbcsport/stream3/stream.m3u8
 #EXTINF:-1 tvg-id="AzTV.az@SD",AzTV HD
 http://185.32.44.154:80/aztv/index.m3u8
@@ -75,7 +75,7 @@ https://stream.ftv.az/live/ftv.m3u8
 https://rtmp.showplus.tv/hls/myshow.m3u8
 #EXTINF:-1 tvg-id="idman.az",İdman TV HD
 http://185.32.44.154:80/idmanaz/index.m3u8
-#EXTINF:-1 tvg-id="CBCSport.az@HD",CBC Sport HD
+#EXTINF:-1 tvg-id="CBCSport.az",CBC Sport HD
 https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/chunklist.m3u8
 #EXTINF:-1 tvg-id="AzTV.az@SD",AzTV HD
 #EXTVLCOPT:http-referrer=https://tvstream.az/
