@@ -1,115 +1,113 @@
 #EXTM3U url-tvg="https://iptvx.one/EPG7"
-#EXTINF:-1,AzTV
+#EXTINF:-1 tvg-id="AzTV.az@SD",AzTV
 https://operativmm.az/tvs/az/stream9/stream.m3u8
-#EXTINF:-1,İctimai TV
+#EXTINF:-1 tvg-id="IctimaiTV.az",İctimai TV
 https://operativmm.az/tvs/ictimai/stream6/stream.m3u8
-#EXTINF:-1,Azad Azərbaycan TV
+#EXTINF:-1 tvg-id="AzadTV.az@HD",Azad Azərbaycan TV
 https://operativmm.az/tvs/atv/stream/stream.m3u8
-#EXTINF:-1,Xəzər TV
+#EXTINF:-1 tvg-id="XezerTV.az@SD",Xəzər TV
 https://operativmm.az/tvs/xezer/stream/stream.m3u8
-#EXTINF:-1,Space TV
+#EXTINF:-1 tvg-id="SpaceTV.az",Space TV
 https://operativmm.az/tvs/space/stream8/stream.m3u8
-#EXTINF:-1,ARB TV
+#EXTINF:-1 tvg-id="ARB.az@SD",ARB TV
 https://operativmm.az/tvs/arb/stream5/stream.m3u8
-#EXTINF:-1,ARB 24
+#EXTINF:-1 tvg-id="ARB24.az@SD",ARB 24
 https://operativmm.az/tvs/arb24/stream/stream.m3u8
-#EXTINF:-1,Real TV
+#EXTINF:-1 tvg-id="RealTV.az",Real TV
 https://operativmm.az/tvs/realtv/stream2/stream.m3u8
-#EXTINF:-1,İdman TV
+#EXTINF:-1 tvg-id="IdmanTV.az",İdman TV
 https://operativmm.az/tvs/idman/stream4/stream.m3u8
-#EXTINF:-1,CBC Sport
+#EXTINF:-1 tvg-id="CBCSport.az@HD",CBC Sport
 https://operativmm.az/tvs/cbcsport/stream3/stream.m3u8
-#EXTINF:-1,AzTV HD
+#EXTINF:-1 tvg-id="AzTV.az@SD",AzTV HD
 http://185.32.44.154:80/aztv/index.m3u8
-#EXTINF:-1,Mədəniyyət TV HD
+#EXTINF:-1 tvg-id="MedeniyyetTV.az",Mədəniyyət TV HD
 http://185.32.44.154:80/medeniyyet/index.m3u8
-#EXTINF:-1,İctimai TV HD
+#EXTINF:-1 tvg-id="IctimaiTV.az",İctimai TV HD
 https://live.itv.az/itv.m3u8
-#EXTINF:-1,Azad Azərbaycan HD
+#EXTINF:-1 tvg-id="AzadTV.az@HD",Azad Azərbaycan HD
 https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
-#EXTINF:-1,ARB 24 HD
+#EXTINF:-1 tvg-id="ARB24.az@SD",ARB 24 HD
 http://185.32.44.154/arb24/index.m3u8
-#EXTINF:-1,Kanal S HD
+#EXTINF:-1 tvg-id="KanalS.az@SD",Kanal S HD
 https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8
-#EXTINF:-1,Baku TV
+#EXTINF:-1 tvg-id="BakuTV.az",Baku TV
 https://rtmp.baku.tv/hls/bakutv.m3u8
-#EXTINF:-1,Baku TV HD
+#EXTINF:-1 tvg-id="BakuTV.az",Baku TV HD
 https://rtmp.baku.tv/hls/bakutv_1080p.m3u8
-#EXTINF:-1,APA TV HD
+#EXTINF:-1 tvg-id="APATV.az",APA TV HD
 http://stream.apa.tv/apastream/index.m3u8
-#EXTINF:-1,Azstar TV HD
+#EXTINF:-1 tvg-id="AzstarTV.az@HD",Azstar TV HD
 https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8
-#EXTINF:-1,Ses TV HD
-http://145.239.37.125:20458/maksimtv/maksimtv/chunklist_w1215296059.m3u8
-#EXTINF:-1,Son Umid TV HD
+#EXTINF:-1 tvg-id="SonUmidTV.az@SD",Son Umid TV HD
 https://cdn-sonumidtv.yayin.com.tr/sonumidtv/sonumidtv/chunklist.m3u8
-#EXTINF:-1,Vilayet TV
+#EXTINF:-1 tvg-id="VilayetTV.az",Vilayet TV
 https://nl.livekadeh.com/hls2/vilayet.m3u8
-#EXTINF:-1,Zahra TV HD
+#EXTINF:-1 tvg-id="ZahraTV.az@SD",Zahra TV HD
 https://ak.imamhussein.live/alzahratvlive/alzahra.smil/playlist.m3u8
 #EXTINF:-1,EL TV
 http://85.132.53.162:1935/live/eltv/playlist.m3u8
-#EXTINF:-1,Kapaz TV
+#EXTINF:-1 tvg-id="KapazTV.az",Kapaz TV
 http://85.132.78.122:8050/hls/stream/index.m3u8
-#EXTINF:-1,Ayaz TV
+#EXTINF:-1 tvg-id="AyazTV.az@SD",Ayaz TV
 https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/720p/720p.m3u8
-#EXTINF:-1,Ayaz TV HD
+#EXTINF:-1 tvg-id="AyazTV.az@SD",Ayaz TV HD
 https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/1080p/1080p.m3u8
-#EXTINF:-1,KN Music TV
-https://cdn4.yayin.com.tr/kntv/video.m3u8
-#EXTINF:-1,KN Music TV HD
-https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Vostok TV
+#EXTINF:-1 tvg-id="KNMusicTV.az",KN Music TV HD
+https://knmusictv.ozelip.com:3573/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="VostokTV.az@SD",Vostok TV
 http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
-#EXTINF:-1,Music Azerbaijan HD
+#EXTINF:-1 tvg-id="MusicAzerbaijan.az@SD",Music Azerbaijan HD
 https://cdn-sinematv.yayin.com.tr/sinematv/sinematv/playlist.m3u8
-#EXTINF:-1,Now Music AZ HD
+#EXTINF:-1 tvg-id="NowMusicAZ.az@SD",Now Music AZ HD
 https://v2.catcast.tv/content/48694/seg-25410024-v1-a1/index.m3u8
-#EXTINF:-1,Ulduz Music AZ HD
+#EXTINF:-1 tvg-id="UlduzMusicAZ.az@SD",Ulduz Music AZ HD
 https://v2.catcast.tv/content/50265/seg-25409976-v1-a1/index.m3u8
-#EXTINF:-1,Kanal 65 Music HD
+#EXTINF:-1 tvg-id="Kanal65Music.az@SD",Kanal 65 Music HD
 https://v2.catcast.tv/content/47437/seg-25409996-v1-a1/index.m3u8
-#EXTINF:-1,TV 1 HD
+#EXTINF:-1 tvg-id="TV1.az@SD",TV 1 HD
 https://telecast.srthub.net/hls/20850e6a-19a8-df31-6690-7e8af2cdf531/streams/v3/play.m3u8
-#EXTINF:-1,Shirvan TV HD
+#EXTINF:-1 tvg-id="ShirvanTV.az@SD",Shirvan TV HD
 https://a8.radyotelekom.com.tr/p/3326/hybrid/play.m3u8
-#EXTINF:-1,FTV HD
+#EXTINF:-1 tvg-id="FTV.az@SD",FTV HD
 https://stream.ftv.az/live/ftv.m3u8
-#EXTINF:-1,İdman TV HD
+#EXTINF:-1 tvg-id="ShowPlusTV.az",Show Plus TV
+https://rtmp.showplus.tv/hls/myshow.m3u8
+#EXTINF:-1 tvg-id="idman.az",İdman TV HD
 http://185.32.44.154:80/idmanaz/index.m3u8
-#EXTINF:-1,CBC Sport HD
+#EXTINF:-1 tvg-id="CBCSport.az@HD",CBC Sport HD
 https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/chunklist.m3u8
-#EXTINF:-1,AzTV HD
+#EXTINF:-1 tvg-id="AzTV.az@SD",AzTV HD
 #EXTVLCOPT:http-referrer=https://tvstream.az/
 https://az.tvstream.az/hls/stream9/index.m3u8
-#EXTINF:-1,Mədəniyyət TV HD
+#EXTINF:-1 tvg-id="MedeniyyetTV.az",Mədəniyyət TV HD
 #EXTVLCOPT:http-referrer=https://tvstream.az/
 https://medeniyyet.tvstream.az/hls/stream10/stream.m3u8
-#EXTINF:-1,İctimai TV HD
+#EXTINF:-1 tvg-id="IctimaiTV.az",İctimai TV HD
 #EXTVLCOPT:http-referrer=https://tvstream.az/
 https://ictimai.tvstream.az/hls/stream6/stream.m3u8
-#EXTINF:-1,Azad Azərbaycan HD
+#EXTINF:-1 tvg-id="AzadTV.az@HD",Azad Azərbaycan HD
 #EXTVLCOPT:http-referrer=https://tvstream.az/
 https://atv.tvstream.az/hls/stream7/stream.m3u8
-#EXTINF:-1,Xəzər TV HD
+#EXTINF:-1 tvg-id="XezerTV.az@SD",Xəzər TV HD
 #EXTVLCOPT:http-referrer=https://tvstream.az/
 https://xezer.tvstream.az/hls/stream/main_stream.m3u8
-#EXTINF:-1,Space TV HD
+#EXTINF:-1 tvg-id="SpaceTV.az",Space TV HD
 #EXTVLCOPT:http-referrer=https://tvstream.az/
 https://space.tvstream.az/hls/stream8/stream.m3u8
-#EXTINF:-1,ARB TV HD
+#EXTINF:-1 tvg-id="ARB.az@SD",ARB TV HD
 #EXTVLCOPT:http-referrer=https://tvstream.az/
 https://arb.tvstream.az/hls/stream5/stream.m3u8
-#EXTINF:-1,ARB 24 HD
+#EXTINF:-1 tvg-id="ARB24.az@SD",ARB 24 HD
 #EXTVLCOPT:http-referrer=https://tvstream.az/
 https://arb24.tvstream.az/hls/stream/stream.m3u8
-#EXTINF:-1,Real TV HD
+#EXTINF:-1 tvg-id="RealTV.az",Real TV HD
 #EXTVLCOPT:http-referrer=https://tvstream.az/
 https://realtv.tvstream.az/hls/stream2/stream.m3u8
-#EXTINF:-1,İdman TV HD
+#EXTINF:-1 tvg-id="idman.az",İdman TV HD
 #EXTVLCOPT:http-referrer=https://tvstream.az/
 https://idman.tvstream.az/hls/stream4/stream.m3u8
-#EXTINF:-1,CBC Sport HD
+#EXTINF:-1 tvg-id="CBCSport.az@HD",CBC Sport HD
 #EXTVLCOPT:http-referrer=https://tvstream.az/
 https://cbcsport.tvstream.az/hls/stream3/stream.m3u8
 #EXTINF:-1,TRT 1
